@@ -12,7 +12,6 @@
 | 5      | Testing and integrating all of the Lunar Lander into the top-level module (`lunarlander`)  (Part 2)  | 15     |
 | -      | Total:                                                                                               | 100    |
 
-**Submitting AI generated modules results in a -100% penalty**
 
 ## Instructional Objectives
 - To learn about and practice Verilog implementations of common arithmetic operations.
